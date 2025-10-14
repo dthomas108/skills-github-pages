@@ -1,4 +1,7 @@
 ---
-title: Welcome to my blog
+HelloWorld!: Welcome to my blog
 ---
 
+# Dedricka Thomas
+
+### Projects
